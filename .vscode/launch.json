@@ -1,0 +1,14 @@
+{
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Spring Boot-UrlShortnerApplication<urlshortner>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.example.urlshortner.UrlShortnerApplication",
+      "projectName": "urlshortner",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env"
+    }
+  ]
+}
