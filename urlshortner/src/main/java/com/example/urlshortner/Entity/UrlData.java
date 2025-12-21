@@ -10,10 +10,10 @@ import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
+@Entity
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
-@Entity
 public class UrlData {
 
   @Id
@@ -22,12 +22,6 @@ public class UrlData {
 
   private String shortCode;
   private String originalUrl;
-
   private LocalDateTime createdAt;
   private LocalDateTime expireAt;
-
-  public String getOriginalUrl() {
-    return originalUrl;
-  }
-
 }
